@@ -1,1 +1,1 @@
-Welcome to the documentation wiki!
+* [Mathématiques](https://github.com/codekodo/documentation/wiki/Math%C3%A9matiques)
